@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  position: relative; font-family: Arial, sans-serif;
+  background: #FFFFFF;
+  border: 3pt solid #08081A;
+  box-sizing: border-box;
+}
+/* Top-right yellow box - 760/1920 = 39.58% width, 540/1080 = 50% height */
+.top-right-yellow {
+  position: absolute;
+  width: 39.58%;
+  height: 50%;
+  right: 0;
+  top: 0;
+  background: #FCD13A;
+  border: 3pt solid #08081A;
+  border-right: none;
+  border-top: none;
+  box-sizing: border-box;
+}
+/* Image box - 760/1920 = 39.58% width, 760/1080 = 70.37% height */
+/* Positioned at 1000,160 = 52.08%, 14.81% from top-left */
+.image-box {
+  position: absolute;
+  width: 39.58%;
+  height: 70.37%;
+  right: 8.33%;
+  top: 14.81%;
+  background: #E8E8E8;
+  border: 3pt solid #08081A;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.image-box p {
+  font-size: 16pt;
+  color: #999999;
+  margin: 0;
+  text-align: center;
+}
+/* Yellow circle decoration - 300/1920 = 15.63% diameter */
+/* Positioned at 1460,780 = 76.04%, 72.22% from top-left */
+.yellow-circle {
+  position: absolute;
+  width: 15.63%;
+  height: 27.78%;
+  right: 8.33%;
+  bottom: 7.41%;
+  background: #FCD13A;
+  border: 3pt solid #08081A;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+/* Left content area */
+.content-left {
+  position: absolute;
+  left: 41pt;
+  top: 41pt;
+  width: 52%;
+}
+.content-left h1 {
+  font-size: 36pt;
+  font-weight: bold;
+  color: #080C1A;
+  margin: 0 0 25pt 0;
+  line-height: 1;
+}
+.content-left p {
+  font-size: 15pt;
+  color: #080C1A;
+  margin: 0 0 25pt 0;
+  line-height: 1.4;
+}
+</style>
+</head>
+<body>
+<div class="content-left">
+  <h1>Heading with some text</h1>
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed malesuada rhoncus elit a iaculis. Mauris lacinia libero ac accumsan suscipit.</p>
+  <p>Integer nibh metus, elementum vel quam at, sagittis faucibus nisi.</p>
+</div>
+<div class="top-right-yellow"></div>
+<div class="image-box">
+  <p>Image<br>placeholder</p>
+</div>
+<div class="yellow-circle"></div>
+</body>
+</html>

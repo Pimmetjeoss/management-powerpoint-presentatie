@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  position: relative; font-family: Arial, sans-serif;
+  background: #FCD13A;
+  border: 3pt solid #08081A;
+  box-sizing: border-box;
+}
+/* White content box - 1311/1920 = 68.28% width, 760/1080 = 70.37% height */
+/* Positioned at 304,160 = 15.83%, 14.81% from top-left */
+.content-box {
+  position: absolute;
+  width: 68.28%;
+  height: 70.37%;
+  left: 15.83%;
+  top: 14.81%;
+  background: #FFFFFF;
+  border: 3pt solid #08081A;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40pt;
+}
+/* Decorative top-right box - 70/1920 width */
+.top-right-box {
+  position: absolute;
+  width: 3.65%;
+  height: 6.48%;
+  right: 19.53%;
+  top: 14.81%;
+  background: #FFFFFF;
+  border: 3pt solid #08081A;
+  box-sizing: border-box;
+}
+/* Big number */
+.big-number {
+  font-size: 108pt;
+  font-weight: bold;
+  color: #080C1A;
+  margin: 0;
+  line-height: 1;
+}
+/* Description text */
+.description {
+  font-size: 27pt;
+  color: #080C1A;
+  margin: 0;
+  margin-top: 20pt;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+<div class="content-box">
+  <h1 class="big-number">42.4%</h1>
+  <p class="description">User retention after 1 month</p>
+</div>
+<div class="top-right-box"></div>
+</body>
+</html>

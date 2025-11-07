@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  position: relative; font-family: Arial, sans-serif;
+  background: #FFFFFF;
+  border: 3pt solid #08081A;
+  box-sizing: border-box;
+}
+/* Left yellow panel - 760/1920 = 39.58% width */
+.left-panel {
+  position: absolute;
+  width: 39.58%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  background: #FCD13A;
+  border: 3pt solid #08081A;
+  border-left: none;
+  border-top: none;
+  border-bottom: none;
+  box-sizing: border-box;
+  padding: 41pt;
+}
+.left-panel h2 {
+  font-size: 14pt;
+  font-weight: bold;
+  color: #080C1A;
+  margin: 0 0 12pt 0;
+  letter-spacing: 0.8pt;
+}
+.left-panel h1 {
+  font-size: 36pt;
+  font-weight: normal;
+  color: #080C1A;
+  margin: 0;
+  line-height: 1.1;
+  letter-spacing: 0.8pt;
+}
+/* Grid container for 4 tiles */
+.grid-container {
+  position: absolute;
+  left: 39.58%;
+  top: 0;
+  width: 60.42%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+/* Tile styling */
+.tile {
+  border: 3pt solid #08081A;
+  border-top: none;
+  border-left: none;
+  padding: 25pt;
+  box-sizing: border-box;
+}
+.tile:nth-child(3),
+.tile:nth-child(4) {
+  border-bottom: none;
+}
+.tile:nth-child(2),
+.tile:nth-child(4) {
+  border-right: none;
+}
+.tile h3 {
+  font-size: 18pt;
+  font-weight: bold;
+  color: #080C1A;
+  margin: 0 0 10pt 0;
+  letter-spacing: 0.8pt;
+}
+.tile p {
+  font-size: 13pt;
+  color: #080C1A;
+  margin: 0;
+  line-height: 1.4;
+}
+</style>
+</head>
+<body>
+<div class="left-panel">
+  <h2>NO ONE READS THIS</h2>
+  <h1>I need some text so this has exactly 4 lines</h1>
+</div>
+<div class="grid-container">
+  <div class="tile">
+    <h3>Some title</h3>
+    <p>Presentations are a great way to convey information.</p>
+  </div>
+  <div class="tile">
+    <h3>Some title</h3>
+    <p>Presentations are a great way to convey information.</p>
+  </div>
+  <div class="tile">
+    <h3>Some title</h3>
+    <p>Presentations are a great way to convey information.</p>
+  </div>
+  <div class="tile">
+    <h3>Some title</h3>
+    <p>Presentations are a great way to convey information.</p>
+  </div>
+</div>
+</body>
+</html>

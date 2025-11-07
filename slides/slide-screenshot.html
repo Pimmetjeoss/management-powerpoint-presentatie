@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  position: relative; font-family: Arial, sans-serif;
+  background: #FCD13A;
+  border: 3pt solid #08081A;
+  box-sizing: border-box;
+}
+/* Screenshot/image area - 1440/1920 = 75% width, 900/1080 = 83.33% height */
+/* Positioned at 240,90 = 12.5%, 8.33% from top-left */
+.screenshot-box {
+  position: absolute;
+  width: 75%;
+  height: 83.33%;
+  left: 12.5%;
+  top: 8.33%;
+  background: #E8E8E8;
+  border: 3pt solid #08081A;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.screenshot-box p {
+  font-size: 18pt;
+  color: #999999;
+  margin: 0;
+  text-align: center;
+}
+/* Top header decorative box - 1440/1920 = 75% width */
+.top-header {
+  position: absolute;
+  width: 75%;
+  height: 6.48%;
+  left: 12.5%;
+  top: 8.33%;
+  background: #FFFFFF;
+  border: 3pt solid #08081A;
+  border-bottom: none;
+  box-sizing: border-box;
+}
+/* Top-right decorative box - 70/1920 = 3.65% width */
+.top-right-box {
+  position: absolute;
+  width: 3.65%;
+  height: 6.48%;
+  right: 16.15%;
+  top: 8.33%;
+  background: #FFFFFF;
+  border: 3pt solid #08081A;
+  box-sizing: border-box;
+}
+</style>
+</head>
+<body>
+<div class="screenshot-box">
+  <p>Screenshot or image<br>placeholder</p>
+</div>
+<div class="top-header"></div>
+<div class="top-right-box"></div>
+</body>
+</html>

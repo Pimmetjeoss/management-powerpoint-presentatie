@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__figma-remote-mcp__get_screenshot",
+      "mcp__figma-remote-mcp__whoami",
+      "mcp__figma-remote-mcp__get_metadata",
+      "mcp__figma-remote-mcp__get_design_context",
+      "Bash(pip show:*)",
+      "Bash(python generate_presentation.py:*)",
+      "Bash(dir:*)",
+      "Bash(python generate_presentation_v2.py:*)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Skill(document-skills:pptx)",
+      "Bash(node generate-una-presentation.js:*)",
+      "Bash(npm install:*)",
+      "Bash(python:*)",
+      "WebFetch(domain:developers.figma.com)",
+      "Bash(node create-about-talk.js:*)",
+      "Bash(node create-arrow.js:*)",
+      "Bash(node create-complete-presentation.js:*)",
+      "Bash(pip install:*)",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

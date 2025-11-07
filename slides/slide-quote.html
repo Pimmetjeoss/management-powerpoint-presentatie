@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  position: relative; font-family: Arial, sans-serif;
+  background: #FCD13A;
+  border: 3pt solid #08081A;
+  box-sizing: border-box;
+}
+/* White content box - 1620/1920 = 84.38% width, 760/1080 = 70.37% height */
+/* Positioned at 150,160 = 7.81%, 14.81% from top-left */
+.content-box {
+  position: absolute;
+  width: 84.38%;
+  height: 70.37%;
+  left: 7.81%;
+  top: 14.81%;
+  background: #FFFFFF;
+  border: 3pt solid #08081A;
+  box-sizing: border-box;
+  padding: 50pt 40pt 30pt 40pt;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+/* Decorative top-right box - 70/1920 width */
+.top-right-box {
+  position: absolute;
+  width: 3.65%;
+  height: 6.48%;
+  right: 11.46%;
+  top: 14.81%;
+  background: #FFFFFF;
+  border: 3pt solid #08081A;
+  box-sizing: border-box;
+}
+/* Quote text */
+.quote-text {
+  font-size: 27pt;
+  line-height: 1.4;
+  color: #080C1A;
+  margin: 0;
+}
+/* Author attribution */
+.quote-author {
+  font-size: 18pt;
+  font-weight: bold;
+  color: #080C1A;
+  margin: 0;
+  margin-top: 20pt;
+}
+</style>
+</head>
+<body>
+<div class="content-box">
+  <p class="quote-text">"Many of life's failures are people who did not realize how close they were to success when they gave up."</p>
+  <p class="quote-author">Thomas A. Edison</p>
+</div>
+<div class="top-right-box"></div>
+</body>
+</html>

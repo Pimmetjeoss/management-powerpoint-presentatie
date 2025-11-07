@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  display: flex; font-family: Arial, sans-serif;
+  background: #FFFFFF;
+}
+/* Left yellow panel - 850/1920 = 44.27% of width */
+.left-panel {
+  width: 44.27%;
+  background: #FCD13A;
+  border: 3pt solid #08081A;
+  display: flex; align-items: center; justify-content: center;
+  padding: 25pt;
+}
+.left-panel h1 {
+  font-size: 42pt;
+  font-weight: bold;
+  color: #080C1A;
+  margin: 0;
+  line-height: 1.2;
+  letter-spacing: 0.8pt;
+}
+/* Right container - 1078/1920 = 56.15% of width */
+.right-container {
+  width: 55.73%;
+  display: flex;
+  flex-direction: column;
+}
+/* Topics header - height 240/1080 = 22.22% of total height */
+.topics-header {
+  height: 22.22%;
+  background: #FFFFFF;
+  border: 3pt solid #08081A;
+  border-left: none;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 40pt;
+}
+.topics-header h2 {
+  font-size: 15pt;
+  font-weight: bold;
+  color: #080C1A;
+  margin: 0;
+}
+/* Content panel - remaining height */
+.content-panel {
+  flex: 1;
+  background: #FFFFFF;
+  border: 3pt solid #08081A;
+  border-left: none;
+  border-top: none;
+  padding: 40pt 40pt 40pt 40pt;
+}
+.content-panel ol {
+  font-size: 15pt;
+  color: #080C1A;
+  margin: 0;
+  padding-left: 25pt;
+  line-height: 1.5;
+}
+.content-panel li {
+  margin-bottom: 3pt;
+}
+</style>
+</head>
+<body>
+<div class="left-panel">
+  <h1>About this talk</h1>
+</div>
+<div class="right-container">
+  <div class="topics-header">
+    <h2>Topics List</h2>
+  </div>
+  <div class="content-panel">
+    <ol>
+      <li>Topic number 1</li>
+      <li>Another topic</li>
+      <li>Topic with a longer title</li>
+      <li>Short topic</li>
+      <li>Topic</li>
+      <li>I am running out of these</li>
+    </ol>
+  </div>
+</div>
+</body>
+</html>

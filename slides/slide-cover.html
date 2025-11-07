@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  position: relative; font-family: Arial, sans-serif;
+  background: #FFFFFF;
+}
+/* Left big box - 1530/1920 = 79.69% width */
+.left-panel {
+  position: absolute;
+  width: 79.69%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  border: 3pt solid #08081A;
+  box-sizing: border-box;
+}
+/* Right yellow panel - 390/1920 = 20.31% width */
+.right-panel {
+  position: absolute;
+  width: 20.31%;
+  height: 100%;
+  right: 0;
+  top: 0;
+  background: #FCD13A;
+  border: 3pt solid #08081A;
+  box-sizing: border-box;
+}
+/* Bottom box in right panel - height 287/1080 = 26.57% */
+.bottom-box {
+  position: absolute;
+  width: 20.31%;
+  height: 26.57%;
+  right: 0;
+  bottom: 0;
+  border: 3pt solid #08081A;
+  border-right: none;
+  border-bottom: none;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* Arrow made from div borders */
+.arrow-container {
+  position: relative;
+  width: 65pt;
+  height: 35pt;
+}
+.arrow-line {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 63pt;
+  height: 0;
+  border-bottom: 3pt solid #08081A;
+}
+.arrow-top {
+  position: absolute;
+  top: 25%;
+  right: 0;
+  width: 25pt;
+  height: 0;
+  border-bottom: 3pt solid #08081A;
+  transform: rotate(45deg);
+  transform-origin: right center;
+}
+.arrow-bottom {
+  position: absolute;
+  bottom: 25%;
+  right: 0;
+  width: 25pt;
+  height: 0;
+  border-bottom: 3pt solid #08081A;
+  transform: rotate(-45deg);
+  transform-origin: right center;
+}
+/* Presentation title - top left at 120,120 */
+.title {
+  position: absolute;
+  left: 45pt;
+  top: 45pt;
+  width: 255pt;
+}
+.title h1 {
+  font-size: 42pt;
+  font-weight: bold;
+  color: #080C1A;
+  margin: 0;
+  line-height: 1.2;
+  letter-spacing: 0.8pt;
+}
+/* Author info - bottom left at 120,876 */
+.author-info {
+  position: absolute;
+  left: 45pt;
+  bottom: 60pt;
+}
+.author-info p {
+  font-size: 15pt;
+  color: #080C1A;
+  margin: 0;
+  line-height: 1.4;
+}
+.author-name {
+  font-weight: 500;
+  margin-bottom: 5pt;
+}
+</style>
+</head>
+<body>
+<div class="left-panel">
+  <div class="title">
+    <h1>Presentation name</h1>
+  </div>
+  <div class="author-info">
+    <p class="author-name">Author Name</p>
+    <p>Designer at Templatery</p>
+  </div>
+</div>
+<div class="right-panel"></div>
+<div class="bottom-box">
+  <div class="arrow-container">
+    <div class="arrow-line"></div>
+    <div class="arrow-top"></div>
+    <div class="arrow-bottom"></div>
+  </div>
+</div>
+</body>
+</html>
